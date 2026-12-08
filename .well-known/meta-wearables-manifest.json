@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "Bike One",
+  "description": "Opens Bike One on the glasses.",
+  "appearance": {
+    "theme_color": "#2E7D32",
+    "icon": { "src": "../icon.svg", "type": "monochrome" }
+  }
+}
