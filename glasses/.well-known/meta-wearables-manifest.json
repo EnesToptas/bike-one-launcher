@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "Bike One Web",
+  "description": "Rent and ride Lime and Forest bikes from the glasses.",
+  "appearance": {
+    "theme_color": "#2E7D32",
+    "icon": { "src": "../icon.svg", "type": "monochrome" }
+  }
+}
